@@ -2,7 +2,7 @@
 
 <!-- now -->
 
-Currently contributing to [ImageLab](https://github.com/c2siorg/imagelab), [Kolibri](https://github.com/learningequality/kolibri) and [Cognitive Firewall](https://github.com/c2siorg/agentic-cognitive-firewall).
+Currently contributing to [Open Food Facts](https://github.com/openfoodfacts/openfoodfacts-explorer), [Mifos Initiative](https://github.com/openMF/web-app) and [ImageLab](https://github.com/c2siorg/imagelab).
 
 <!-- /now -->
 
