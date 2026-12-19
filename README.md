@@ -2,7 +2,7 @@
 
 <!-- now -->
 
-Currently contributing to [Open Food Facts](https://github.com/openfoodfacts/openfoodfacts-explorer), [Mifos Initiative](https://github.com/openMF/web-app) and [ImageLab](https://github.com/c2siorg/imagelab).
+Currently contributing to [ImageLab](https://github.com/c2siorg/imagelab), [Open Food Facts](https://github.com/openfoodfacts/openfoodfacts-explorer) and [Mifos Initiative](https://github.com/openMF/web-app).
 
 <!-- /now -->
 
