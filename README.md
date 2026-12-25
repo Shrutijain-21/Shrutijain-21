@@ -6,6 +6,10 @@ Currently contributing to [ImageLab](https://github.com/c2siorg/imagelab), [Open
 
 <!-- /now -->
 
+### Merged today
+
+<a href="https://github.com/pulls?q=is%3Apr+is%3Amerged+author%3AShrutijain-21+-user%3AShrutijain-21+sort%3Aupdated-desc"><img src="today.svg" width="100%" alt="How many of my open source pull requests were merged today, India time. Updates every few minutes."></a>
+
 ### Latest merged
 
 <a href="https://github.com/pulls?q=is%3Apr+is%3Amerged+author%3AShrutijain-21+-user%3AShrutijain-21"><img src="merged.svg" width="100%" alt="My three most recently merged open source pull requests. Click to see all of them."></a>

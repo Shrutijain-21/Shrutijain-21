@@ -3,7 +3,7 @@
   "private": true,
   "type": "module",
   "scripts": {
-    "build": "node city.js && node merged.js && node projects.js && node skills.js && node hours.js && node streak.js"
+    "build": "node city.js && node merged.js && node today.js && node projects.js && node skills.js && node hours.js && node streak.js"
   },
   "dependencies": {
     "@fontsource/jost": "^5.3.1",
