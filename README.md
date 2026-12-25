@@ -6,14 +6,6 @@ Currently contributing to [ImageLab](https://github.com/c2siorg/imagelab), [Open
 
 <!-- /now -->
 
-### Merged today
-
-<a href="https://github.com/pulls?q=is%3Apr+is%3Amerged+author%3AShrutijain-21+-user%3AShrutijain-21+sort%3Aupdated-desc"><img src="today.svg" width="100%" alt="How many of my open source pull requests were merged today, India time. Updates every few minutes."></a>
-
-### Merged in total
-
-<a href="https://github.com/pulls?q=is%3Apr+is%3Amerged+author%3AShrutijain-21+-user%3AShrutijain-21+merged%3A%3C%3D2026-12-25"><img src="total.svg" width="100%" alt="How many of my open source pull requests were merged up to 25 December 2026."></a>
-
 ### Latest merged
 
 <a href="https://github.com/pulls?q=is%3Apr+is%3Amerged+author%3AShrutijain-21+-user%3AShrutijain-21"><img src="merged.svg" width="100%" alt="My three most recently merged open source pull requests. Click to see all of them."></a>
@@ -35,6 +27,8 @@ Live demo: [Recall](https://recall-agent-up1e.onrender.com)
 <img src="hours.svg" width="100%" alt="A chart of my public commits by hour of the day in India time, under a sky that runs from dawn to night.">
 
 ### Streak
+
+<a href="https://github.com/pulls?q=is%3Apr+is%3Amerged+author%3AShrutijain-21+-user%3AShrutijain-21+sort%3Aupdated-desc"><img src="prs.svg" alt="How many of my open source pull requests were merged today, India time, and in total."></a>
 
 <img src="streak.svg" width="100%" alt="My GitHub contribution streak: current streak, longest streak, and a calendar of the last 12 months.">
 

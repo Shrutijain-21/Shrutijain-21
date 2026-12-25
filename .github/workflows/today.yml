@@ -15,11 +15,11 @@ jobs:
         with:
           node-version: 22
       - run: npm ci
-      - run: node today.js
+      - run: node prs.js
         env:
           GITHUB_TOKEN: ${{ github.token }}
       - run: |
-          git add today.svg
+          git add prs.svg
           git diff --cached --quiet && exit 0
           git config user.name "github-actions[bot]"
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
