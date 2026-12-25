@@ -28,7 +28,7 @@ Live demo: [Recall](https://recall-agent-up1e.onrender.com)
 
 ### Streak
 
-<a href="https://github.com/pulls?q=is%3Apr+is%3Amerged+author%3AShrutijain-21+-user%3AShrutijain-21+sort%3Aupdated-desc"><img src="prs.svg" alt="How many of my open source pull requests were merged today, India time, and in total."></a>
+<a href="https://github.com/pulls?q=is%3Apr+is%3Amerged+author%3AShrutijain-21+-user%3AShrutijain-21+sort%3Aupdated-desc"><img src="prs.svg" alt="How many of my open source pull requests were merged in total."></a>
 
 <img src="streak.svg" width="100%" alt="My GitHub contribution streak: current streak, longest streak, and a calendar of the last 12 months.">
 
