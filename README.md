@@ -32,4 +32,4 @@ Live demo: [Recall](https://recall-agent-up1e.onrender.com)
 
 <img src="streak.svg" width="100%" alt="My GitHub contribution streak: current streak, longest streak, and a calendar of the last 12 months.">
 
-[LinkedIn](https://www.linkedin.com/in/shruti-jain-248b58313/) · [X](https://x.com/ShrutiJain75446)
+[LinkedIn](https://www.linkedin.com/in/shruti-jain-248b58313/) · [X](https://x.com/ShrutiJain75446).  
