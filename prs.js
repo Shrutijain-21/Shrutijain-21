@@ -3,11 +3,10 @@ import { writeFileSync } from "node:fs";
 import { github, USER } from "./github.js";
 import { light, regular, text } from "./text.js";
 
-const UNTIL = "2026-12-25T23:59:59+05:30";
 const base = `is:pr is:public is:merged author:${USER} -user:${USER}`;
 
 const { total } = await github(`{
-  total:search(type:ISSUE,first:0,query:"${base} merged:<=${UNTIL}"){issueCount}
+  total:search(type:ISSUE,first:0,query:"${base}"){issueCount}
 }`);
 
 // Lay the line out left to right: [dot] 45 merged in total
